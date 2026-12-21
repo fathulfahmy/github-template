@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # Add setup and checks here, for example:
+      # - uses: actions/setup-node@v7
+      #   with:
+      #     node-version: 24
+      # - run: npm ci
+      # - run: npm test
