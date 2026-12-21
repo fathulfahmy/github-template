@@ -1,190 +1,63 @@
-<!-- https://github.com/othneildrew/Best-README-Template -->
-
-<a id="readme-top"></a>
-
-<!-- PROJECT SHIELDS -->
 <!--
-*** I'm using markdown "reference style" links for readability.
-*** Reference links are enclosed in brackets [ ] instead of parentheses ( ).
-*** See the bottom of this document for the declaration of the reference variables
-*** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
-*** https://www.markdownguide.org/basic-syntax/#reference-style-links
+search and replace changethis_* tokens
+
+- changethis_repo_username e.g. fathulfahmy
+- changethis_repo_name e.g. github-template
+- changethis_author_username e.g. fathulfahmy
+- changethis_author_name e.g. Fathul Fahmy
+- changethis_coc_email e.g. contact@fathulfahmy.com
+- changethis_security_email e.g. contact@fathulfahmy.com
+- changethis_discussion_platform e.g. GitHub Discussions
+- changethis_discussion_url e.g. https://github.com/changethis_repo_username/changethis_repo_name/discussions
+- changethis_social_platform e.g. LinkedIn
+- changethis_social_url e.g. https://www.linkedin.com/in/fathulfahmy
+- changethis_readme_project_name e.g. GitHub Template
+- changethis_readme_description e.g. GitHub repository template with issue templates, contributing guide, security policy, code of conduct, and editorconfig.
+- changethis_readme_quick_start e.g. commands or steps to install and use the project, optionally in a fenced code block
+- changethis_readme_features e.g. markdown bullet list of one or more features, each formatted as - **Feature name** - Feature description
+- changethis_readme_docs_url e.g. https://github.com/fathulfahmy/github-template
+- changethis_contributing_development e.g. git clone https://github.com/fathulfahmy/github-template.git && cd github-template
+- changethis_license_name e.g. MIT
 -->
 
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![project_license][license-shield]][license-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
+# changethis_readme_project_name
 
-<!-- PROJECT LOGO -->
-<br />
-<div align="center">
-  <a href="https://github.com/fathulfahmy/repo_name">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
-  </a>
+changethis_readme_description
 
-<h3 align="center">project_title</h3>
+## Quick Start
 
-  <p align="center">
-    project_description
-    <br />
-    <a href="https://github.com/fathulfahmy/repo_name"><strong>Explore the docs »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/fathulfahmy/repo_name/issues/new?template=bug-report.yml">Report Bug</a>
-    &middot;
-    <a href="https://github.com/fathulfahmy/repo_name/issues/new?template=feature-request.yml">Request Feature</a>
-  </p>
-</div>
+changethis_readme_quick_start
 
-<!-- TABLE OF CONTENTS -->
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li>
-      <a href="#about-the-project">About The Project</a>
-      <ul>
-        <li><a href="#built-with">Built With</a></li>
-      </ul>
-    </li>
-    <li>
-      <a href="#getting-started">Getting Started</a>
-      <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
-      </ul>
-    </li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#contributing">Contributing</a></li>
-    <li><a href="#license">License</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
-  </ol>
-</details>
+## Features
 
-<!-- ABOUT THE PROJECT -->
+changethis_readme_features
 
-## About The Project
+## Documentation
 
-[![Product Name Screen Shot][product-screenshot]](https://example.com)
+The documentation is available on [changethis_readme_docs_url](changethis_readme_docs_url).
 
-Here's a blank template to get started. To avoid retyping too much info, do a search and replace with your text editor for the following: `repo_name`, `project_title`, `project_description`, `project_license`
+## Communication
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-### Built With
-
-- [React.js](https://reactjs.org/)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- GETTING STARTED -->
-
-## Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/)
-- [NPM](https://www.npmjs.com/)
-
-### Installation
-
-1. Clone the project repo
-
-   ```sh
-   git clone https://github.com/fathulfahmy/repo_name.git
-   ```
-
-2. Navigate to the project directory
-
-   ```sh
-   cd repo_name
-   ```
-
-3. Install dependencies
-   ```sh
-   npm install
-   ```
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- USAGE EXAMPLES -->
-
-## Usage
-
-1. Run server
-   ```sh
-   npm run dev
-   ```
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- CONTRIBUTING -->
+[changethis_discussion_platform](changethis_discussion_url) and [changethis_social_platform](changethis_social_url) are available.
 
 ## Contributing
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+Contributions Welcome! You can contribute in the following ways.
 
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-Don't forget to give the project a star! Thanks again!
+- Create an Issue - Propose a new feature. Report a bug.
+- Share - Share your thoughts on blog, social media, and others.
+- Sponsor - Support the maintainers through GitHub Sponsors: [@changethis_author_username](https://github.com/sponsors/changethis_author_username).
 
-1. Fork the Project
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'feat: add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+For more details, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+## Contributors
 
-### Top contributors:
+Thanks to [all contributors](https://github.com/changethis_repo_username/changethis_repo_name/graphs/contributors)!
 
-<a href="https://github.com/fathulfahmy/repo_name/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=fathulfahmy/repo_name" alt="contrib.rocks image" />
-</a>
+## Authors
 
-<!-- LICENSE -->
+changethis_author_name https://github.com/changethis_author_username
 
 ## License
 
-Distributed under the project_license. See `LICENSE.md` for more information.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- CONTACT -->
-
-## Contact
-
-Fathul Fahmy - [LinkedIn](https://linkedin.com/in/fathulfahmy) - fathulfahmy@protonmail.com
-
-Project Link: [https://github.com/fathulfahmy/repo_name](https://github.com/fathulfahmy/repo_name)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- ACKNOWLEDGMENTS -->
-
-## Acknowledgments
-
-- []()
-- []()
-- []()
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-
-[contributors-shield]: https://img.shields.io/github/contributors/fathulfahmy/repo_name.svg?style=for-the-badge
-[contributors-url]: https://github.com/fathulfahmy/repo_name/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/fathulfahmy/repo_name.svg?style=for-the-badge
-[forks-url]: https://github.com/fathulfahmy/repo_name/network/members
-[stars-shield]: https://img.shields.io/github/stars/fathulfahmy/repo_name.svg?style=for-the-badge
-[stars-url]: https://github.com/fathulfahmy/repo_name/stargazers
-[issues-shield]: https://img.shields.io/github/issues/fathulfahmy/repo_name.svg?style=for-the-badge
-[issues-url]: https://github.com/fathulfahmy/repo_name/issues
-[license-shield]: https://img.shields.io/github/license/fathulfahmy/repo_name.svg?style=for-the-badge
-[license-url]: https://github.com/fathulfahmy/repo_name/blob/master/LICENSE.md
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/fathulfahmy
-[product-screenshot]: images/screenshot.png
+Distributed under the changethis_license_name License. See [LICENSE](LICENSE) for more information.

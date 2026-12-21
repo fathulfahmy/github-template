@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ❓ Questions
+    url: changethis_discussion_url
+    about: Ask your questions on the changethis_discussion_platform.
