@@ -44,7 +44,7 @@ The documentation is available on [changethis_readme_docs_url](changethis_readme
 
 Contributions Welcome! You can contribute in the following ways.
 
-- Create an Issue - Propose a new feature. Report a bug.
+- Create an Issue - [Propose a new feature](https://github.com/changethis_repo_username/changethis_repo_name/issues/new?template=feature-request.yml). [Report a bug](https://github.com/changethis_repo_username/changethis_repo_name/issues/new?template=bug-report.yml).
 - Share - Share your thoughts on blog, social media, and others.
 - Sponsor - Support the maintainers through GitHub Sponsors: [@changethis_author_username](https://github.com/sponsors/changethis_author_username).
 
@@ -56,7 +56,7 @@ Thanks to [all contributors](https://github.com/changethis_repo_username/changet
 
 ## Authors
 
-changethis_author_name https://github.com/changethis_author_username
+[changethis_author_name](https://github.com/changethis_author_username)
 
 ## License
 
